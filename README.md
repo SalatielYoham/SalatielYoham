@@ -11,4 +11,6 @@
 
 ### Projetos autorais
 
+**[Markion](https://markion.com.br)** · Meu estúdio independente de sites, mídia paga e automação, com atendimento direto e poucos clientes por vez.
+
 **Trama** · Estúdio de vídeo para canais sem rosto no YouTube, em desenvolvimento. O aplicativo reúne organização de cenas, narração, legendas e exportação em um só fluxo.
